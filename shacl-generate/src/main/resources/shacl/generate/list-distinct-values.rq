@@ -1,0 +1,6 @@
+SELECT DISTINCT ?x
+WHERE {
+  ?uri a $type .
+  ?uri $property ?x .
+}
+LIMIT $limit

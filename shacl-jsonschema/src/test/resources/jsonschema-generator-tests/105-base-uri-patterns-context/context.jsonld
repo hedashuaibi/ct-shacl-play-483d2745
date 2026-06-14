@@ -1,0 +1,6 @@
+{
+    "@base": "https://data.europarl.europa.eu/",
+    "id": "@id",
+    "property": "http://example.org/property"
+}
+
